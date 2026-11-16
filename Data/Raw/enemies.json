@@ -1,0 +1,1165 @@
+{
+  "flood_01": {
+    "id": "flood_01",
+    "name": "失压铆钉工",
+    "map_index": 0,
+    "hp": 12,
+    "hp_solo": 12,
+    "hp_multi": 30,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "铆击",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "加压",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "整顿",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 1,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "flood_02": {
+    "id": "flood_02",
+    "name": "锈鳃巡检偶",
+    "map_index": 0,
+    "hp": 14,
+    "hp_solo": 14,
+    "hp_multi": 36,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "巡检刺",
+        "kind": "attack",
+        "value": 2,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "检查",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 1,
+        "secondary": 0
+      },
+      {
+        "name": "纠偏",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "flood_03": {
+    "id": "flood_03",
+    "name": "回流拖船",
+    "map_index": 0,
+    "hp": 16,
+    "hp_solo": 16,
+    "hp_multi": 42,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "蓄流",
+        "kind": "wait",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "冲流",
+        "kind": "attack",
+        "value": 6,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "回流",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "flood_04": {
+    "id": "flood_04",
+    "name": "逆响报时鸦",
+    "map_index": 0,
+    "hp": 14,
+    "hp_solo": 14,
+    "hp_multi": 36,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "报时",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "共振",
+        "kind": "attack",
+        "value": 2,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "失拍",
+        "kind": "wait",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "flood_05": {
+    "id": "flood_05",
+    "name": "闸门监工",
+    "map_index": 0,
+    "hp": 22,
+    "hp_solo": 22,
+    "hp_multi": 60,
+    "defense": 1,
+    "cycle": [
+      {
+        "name": "监工",
+        "kind": "attack",
+        "value": 5,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "闭闸",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 2,
+        "secondary": 0
+      },
+      {
+        "name": "双闸",
+        "kind": "attack",
+        "value": 3,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": true,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "flood_06": {
+    "id": "flood_06",
+    "name": "潮汐清道夫",
+    "map_index": 0,
+    "hp": 24,
+    "hp_solo": 24,
+    "hp_multi": 64,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "清道",
+        "kind": "attack",
+        "value": 2,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "潮汐",
+        "kind": "attack",
+        "value": 4,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "扫尾",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": true,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "flood_07": {
+    "id": "flood_07",
+    "name": "沉钟守门人",
+    "map_index": 0,
+    "hp": 36,
+    "hp_solo": 36,
+    "hp_multi": 96,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "点名",
+        "kind": "attack",
+        "value": 5,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 2
+      },
+      {
+        "name": "淹没刻度",
+        "kind": "attack",
+        "value": 2,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "落闸",
+        "kind": "attack",
+        "value": 4,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0,
+        "extra_last": 3,
+        "extra_buff": "flood_07_echo"
+      }
+    ],
+    "boss": true,
+    "elite": false,
+    "environment": "tide",
+    "buffs": [
+      {
+        "id": "flood_07_armor",
+        "name": "铆合护甲",
+        "defense": 1
+      },
+      {
+        "id": "flood_07_echo",
+        "name": "三重锁闸",
+        "defense": 0
+      }
+    ],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "flood_08": {
+    "id": "flood_08",
+    "name": "零点总工程师",
+    "map_index": 0,
+    "hp": 40,
+    "hp_solo": 40,
+    "hp_multi": 108,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "封炉",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 2,
+        "secondary": 0
+      },
+      {
+        "name": "铆钉雨",
+        "kind": "attack",
+        "value": 3,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "蒸汽广播",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "归零锤",
+        "kind": "attack",
+        "value": 7,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0,
+        "buff_bonus": 2,
+        "bonus_buff": "flood_08_echo"
+      }
+    ],
+    "boss": true,
+    "elite": false,
+    "environment": "pressure",
+    "buffs": [
+      {
+        "id": "flood_08_armor",
+        "name": "隔热外壳",
+        "defense": 1
+      },
+      {
+        "id": "flood_08_echo",
+        "name": "余压回收",
+        "defense": 0
+      }
+    ],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_01": {
+    "id": "pages_01",
+    "name": "失名信差",
+    "map_index": 1,
+    "hp": 18,
+    "hp_solo": 18,
+    "hp_multi": 46,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "投递",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "退信",
+        "kind": "attack",
+        "value": 6,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "群投",
+        "kind": "attack",
+        "value": 2,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_02": {
+    "id": "pages_02",
+    "name": "覆写巡逻者",
+    "map_index": 1,
+    "hp": 20,
+    "hp_solo": 20,
+    "hp_multi": 52,
+    "defense": 1,
+    "cycle": [
+      {
+        "name": "盖章",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 1,
+        "secondary": 0
+      },
+      {
+        "name": "覆写",
+        "kind": "attack",
+        "value": 5,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "注销",
+        "kind": "attack",
+        "value": 5,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_03": {
+    "id": "pages_03",
+    "name": "空白剧场偶",
+    "map_index": 1,
+    "hp": 22,
+    "hp_solo": 22,
+    "hp_multi": 58,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "双偶",
+        "kind": "attack",
+        "value": 2,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "幕间",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "谢幕",
+        "kind": "wait",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_04": {
+    "id": "pages_04",
+    "name": "剪页兽",
+    "map_index": 1,
+    "hp": 23,
+    "hp_solo": 23,
+    "hp_multi": 60,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "剪页",
+        "kind": "attack",
+        "value": 6,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "切口",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 3
+      },
+      {
+        "name": "折页",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 1,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_05": {
+    "id": "pages_05",
+    "name": "注释审判官",
+    "map_index": 1,
+    "hp": 30,
+    "hp_solo": 30,
+    "hp_multi": 82,
+    "defense": 1,
+    "cycle": [
+      {
+        "name": "审判",
+        "kind": "attack",
+        "value": 6,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "注释",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "双驳",
+        "kind": "attack",
+        "value": 4,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": true,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_06": {
+    "id": "pages_06",
+    "name": "装订收税者",
+    "map_index": 1,
+    "hp": 34,
+    "hp_solo": 34,
+    "hp_multi": 92,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "装订",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 2,
+        "secondary": 0
+      },
+      {
+        "name": "征收",
+        "kind": "attack",
+        "value": 5,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "归档",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": true,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_07": {
+    "id": "pages_07",
+    "name": "白页编修官",
+    "map_index": 1,
+    "hp": 48,
+    "hp_solo": 48,
+    "hp_multi": 130,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "追索原稿",
+        "kind": "attack",
+        "value": 6,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 3
+      },
+      {
+        "name": "装订终稿",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 2,
+        "secondary": 0
+      },
+      {
+        "name": "删去名字",
+        "kind": "attack",
+        "value": 4,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0,
+        "buff_bonus": 2,
+        "bonus_buff": "pages_07_echo",
+        "bonus_last_only": true
+      }
+    ],
+    "boss": true,
+    "elite": false,
+    "environment": "pages",
+    "buffs": [
+      {
+        "id": "pages_07_armor",
+        "name": "装订封皮",
+        "defense": 1
+      },
+      {
+        "id": "pages_07_echo",
+        "name": "落款追索",
+        "defense": 0
+      }
+    ],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "pages_08": {
+    "id": "pages_08",
+    "name": "失名合唱团",
+    "map_index": 1,
+    "hp": 54,
+    "hp_solo": 54,
+    "hp_multi": 146,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "试音",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "对唱",
+        "kind": "attack",
+        "value": 4,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "无人报幕",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0,
+        "extra_last": 3,
+        "extra_buff": "pages_08_echo"
+      }
+    ],
+    "boss": true,
+    "elite": false,
+    "environment": "rhythm",
+    "buffs": [
+      {
+        "id": "pages_08_armor",
+        "name": "群声壁",
+        "defense": 1
+      },
+      {
+        "id": "pages_08_echo",
+        "name": "重唱",
+        "defense": 0
+      }
+    ],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_01": {
+    "id": "observatory_01",
+    "name": "失步测绘偶",
+    "map_index": 2,
+    "hp": 23,
+    "hp_solo": 23,
+    "hp_multi": 60,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "测距",
+        "kind": "attack",
+        "value": 6,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "校准",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 1,
+        "secondary": 0
+      },
+      {
+        "name": "定位",
+        "kind": "attack",
+        "value": 7,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_02": {
+    "id": "observatory_02",
+    "name": "余秒猎犬",
+    "map_index": 2,
+    "hp": 25,
+    "hp_solo": 25,
+    "hp_multi": 66,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "双咬",
+        "kind": "attack",
+        "value": 3,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "啸叫",
+        "kind": "attack",
+        "value": 3,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "猎秒",
+        "kind": "attack",
+        "value": 7,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_03": {
+    "id": "observatory_03",
+    "name": "断轨巡逻机",
+    "map_index": 2,
+    "hp": 27,
+    "hp_solo": 27,
+    "hp_multi": 72,
+    "defense": 1,
+    "cycle": [
+      {
+        "name": "收轨",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 1,
+        "secondary": 0
+      },
+      {
+        "name": "断轨",
+        "kind": "attack",
+        "value": 8,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "分流",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 4
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_04": {
+    "id": "observatory_04",
+    "name": "残光观测眼",
+    "map_index": 2,
+    "hp": 29,
+    "hp_solo": 29,
+    "hp_multi": 78,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "聚焦",
+        "kind": "wait",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "扫描",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "双影",
+        "kind": "attack",
+        "value": 4,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": false,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_05": {
+    "id": "observatory_05",
+    "name": "断秒校准师",
+    "map_index": 2,
+    "hp": 38,
+    "hp_solo": 38,
+    "hp_multi": 104,
+    "defense": 1,
+    "cycle": [
+      {
+        "name": "校准",
+        "kind": "attack",
+        "value": 8,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "断秒",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "切分",
+        "kind": "attack",
+        "value": 5,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": true,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_06": {
+    "id": "observatory_06",
+    "name": "回环警卫",
+    "map_index": 2,
+    "hp": 42,
+    "hp_solo": 42,
+    "hp_multi": 114,
+    "defense": 1,
+    "cycle": [
+      {
+        "name": "警卫",
+        "kind": "attack",
+        "value": 4,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "回环",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 2,
+        "secondary": 0
+      },
+      {
+        "name": "封锁",
+        "kind": "attack",
+        "value": 5,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": false,
+    "elite": true,
+    "environment": "",
+    "buffs": [],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_07": {
+    "id": "observatory_07",
+    "name": "终刻观测者",
+    "map_index": 2,
+    "hp": 62,
+    "hp_solo": 62,
+    "hp_multi": 170,
+    "defense": 1,
+    "cycle": [
+      {
+        "name": "定点",
+        "kind": "attack",
+        "value": 8,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 3
+      },
+      {
+        "name": "闭合观测罩",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 2,
+        "secondary": 0
+      },
+      {
+        "name": "分秒切割",
+        "kind": "attack",
+        "value": 5,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0,
+        "buff_bonus": 2,
+        "bonus_buff": "observatory_07_echo",
+        "bonus_last_only": true
+      },
+      {
+        "name": "全域扫描",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      }
+    ],
+    "boss": true,
+    "elite": false,
+    "environment": "observation",
+    "buffs": [
+      {
+        "id": "observatory_07_armor",
+        "name": "观测罩",
+        "defense": 1
+      },
+      {
+        "id": "observatory_07_echo",
+        "name": "秒针棱刃",
+        "defense": 0
+      }
+    ],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  },
+  "observatory_08": {
+    "id": "observatory_08",
+    "name": "未发生之影",
+    "map_index": 2,
+    "hp": 68,
+    "hp_solo": 68,
+    "hp_multi": 186,
+    "defense": 0,
+    "cycle": [
+      {
+        "name": "先于抵达",
+        "kind": "attack",
+        "value": 7,
+        "segments": 1,
+        "all": false,
+        "guard": 0,
+        "secondary": 3
+      },
+      {
+        "name": "无声失约",
+        "kind": "attack",
+        "value": 4,
+        "segments": 1,
+        "all": true,
+        "guard": 0,
+        "secondary": 0
+      },
+      {
+        "name": "重叠终点",
+        "kind": "attack",
+        "value": 5,
+        "segments": 2,
+        "all": false,
+        "guard": 0,
+        "secondary": 0,
+        "extra_last": 4,
+        "extra_buff": "observatory_08_echo"
+      },
+      {
+        "name": "未定间隙",
+        "kind": "guard",
+        "value": 0,
+        "segments": 1,
+        "all": false,
+        "guard": 2,
+        "secondary": 0
+      }
+    ],
+    "boss": true,
+    "elite": false,
+    "environment": "countdown",
+    "buffs": [
+      {
+        "id": "observatory_08_armor",
+        "name": "未定壳",
+        "defense": 1
+      },
+      {
+        "id": "observatory_08_echo",
+        "name": "重影",
+        "defense": 0
+      }
+    ],
+    "portrait": "full_body",
+    "animation": "Live2D"
+  }
+}

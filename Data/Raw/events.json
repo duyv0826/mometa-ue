@@ -1,0 +1,506 @@
+{
+  "F-E01": {
+    "id": "F-E01",
+    "name": "第七次换下的钟",
+    "map_index": 0,
+    "text": "看守小钟的老人摊开七只盒子，每只装着一代拆下的零件。现在的钟没有一块材料来自最初那只，可街坊仍依它醒来。他问拾者：若把旧零件拼回去，该把哪一只交给即将搬走的人？旁边的孩子只问，明天还能不能准时听见钟响。",
+    "choices": [
+      {
+        "id": "F-E01_choice_0",
+        "text": "把仍然报时的钟交给街坊",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "F-E01_choice_1",
+        "text": "拼回旧零件，作为另一只钟保存",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      },
+      {
+        "id": "F-E01_choice_2",
+        "text": "请街坊分别留下自己记得的钟声，不替他们定名",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "flood_04",
+    "ending": "第一种结尾由孩子接过发条；第二种把新旧两只钟并排挂起；第三种留下数段略有差别的哼唱。老人最后问的都是“明天谁来拧发条”，把抽象身份重新交给日常照料。",
+    "thought": "忒修斯之船问题，身份的材料与连续性。"
+  },
+  "F-E02": {
+    "id": "F-E02",
+    "name": "两边的水位",
+    "map_index": 0,
+    "text": "值班员守着一根只能再转动一次的操纵杆。向东能保住仍有人住的低街，向西能保住供应全城的滤水机。两张名单都不完整，居民也没有停下来等玩家作决定。值班员不是请求一个完美答案，而是请求有人一起在操作记录上签名。",
+    "choices": [
+      {
+        "id": "F-E02_choice_0",
+        "text": "优先疏散眼前居民，再让机器停转",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "F-E02_choice_1",
+        "text": "保住滤水机并向低街发出警报",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "F-E02_choice_2",
+        "text": "不代签，协助值班员公开两边风险后由当班工人决定",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "flood_01",
+    "ending": "居民开始撤离，或滤水机重新转动，或工人完成共同签名。镜头都停在尚未写完的处置记录上，不用事后凭空出现的死亡名单证明某方错误。",
+    "thought": "结果责任、程序正当性与信息不完备。这里不使用“杀少救多”的现成故事结构，也不把任一选择写成道德胜利。"
+  },
+  "F-E03": {
+    "id": "F-E03",
+    "name": "最后一份工钱",
+    "map_index": 0,
+    "text": "工棚里有一袋救援工钱。年轻人工作最长，伤者承担了最危险的工序，带孩子的老人最需要它。账本只记出勤时间，三个人却都能讲出账本没有记下的劳动。玩家无法创造更多钱，但可以改变它被解释的方式。",
+    "choices": [
+      {
+        "id": "F-E03_choice_0",
+        "text": "按记录工时分配",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      },
+      {
+        "id": "F-E03_choice_1",
+        "text": "优先照顾眼下最困难的人",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "F-E03_choice_2",
+        "text": "三人共同决定并保留分配理由",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "flood_02",
+    "ending": "按工时分配留下伤者的一次沉默；按需要分配留下年轻人尚未说完的话；共同决定则留下争论的记录。三者都有人将工棚门扶住，让另两人先走。",
+    "thought": "贡献、公平与需要之间的分配冲突。"
+  },
+  "F-E04": {
+    "id": "F-E04",
+    "name": "无人值守的闸",
+    "map_index": 0,
+    "text": "一座偏僻水闸每天要有人手动校正，却没有居民记得是谁先接下这份差事。最后一位工人准备离城，桌上放着一把扳手和一张写满后继者姓名的纸。纸已经到最后一行，闸后还有亮着灯的屋子。",
+    "choices": [
+      {
+        "id": "F-E04_choice_0",
+        "text": "把剩余修件用于延长自动运行时间",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "F-E04_choice_1",
+        "text": "唤醒旧巡检系统代班",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "F-E04_choice_2",
+        "text": "把扳手与完整维修方法留在能被看见的地方",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      }
+    ],
+    "reward_count": 2,
+    "enemy_id": "flood_02",
+    "ending": "闸门仍需有人维护，方案改变的只是下一位维护者能获得什么帮助。工人把自己写进最后一行，再在纸边添了一条没有姓名的横线。",
+    "thought": "公共事务与代际责任。双奖励来自工人留下的两箱不同工具，不是评价玩家更加高尚。"
+  },
+  "P-E01": {
+    "id": "P-E01",
+    "name": "没有收件人的信",
+    "map_index": 1,
+    "text": "信差的包里全是送达过的信，却找不到任何收件人。每封都有人批注“我确实等过它”。信差担心，把信烧掉会伤害等待过的人，继续背着又让所有人永远等下去。他请玩家帮自己决定这一次该怎样投递。",
+    "choices": [
+      {
+        "id": "P-E01_choice_0",
+        "text": "公开投递记录，让愿意认领的人来取",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      },
+      {
+        "id": "P-E01_choice_1",
+        "text": "按旧地址逐一重送",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "P-E01_choice_2",
+        "text": "保留空信封，将正文封存并开放查询",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "pages_01",
+    "ending": "有人认出字迹，有人只认出等待的感觉，还有一些信仍然无人领取。信差终于在登记簿增加“暂未找到”，不再把无法送达等同于从未有人写过。",
+    "thought": "社会见证与私人经验的边界。"
+  },
+  "P-E02": {
+    "id": "P-E02",
+    "name": "借来的夏天",
+    "map_index": 1,
+    "text": "旧记忆馆出售一段海边的夏天。一位从未见海的人说，它是自己最真实的快乐；原来的记忆主人却说，那天其实一直在下雨。两个人都没有说谎。店主急着让玩家在“赝品”或“真品”上盖章，标签一旦贴上，记忆就会涨价或被销毁。",
+    "choices": [
+      {
+        "id": "P-E02_choice_0",
+        "text": "标注来源与改动记录，不替体验定价",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "P-E02_choice_1",
+        "text": "要求把未经加工的版本一起播放",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "P-E02_choice_2",
+        "text": "拒绝二选一标签，允许二人各自命名",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "pages_03",
+    "ending": "店主撤下真伪印章，改贴来源、原版或两个名字。未见过海的人仍说自己快乐，原主人也仍坚持记得雨声，二人的经验没有互相注销。",
+    "thought": "经验的真实性与来源真实性的区别。"
+  },
+  "P-E03": {
+    "id": "P-E03",
+    "name": "替我忘记",
+    "map_index": 1,
+    "text": "一位居民拿着自愿删除记忆的申请。她不愿再被一场事故定义，而她的朋友希望保留那次共同逃生的全部细节。申请表只有“同意”与“拒绝”，旁边的空白处却写着许多想说而未说完的话。",
+    "choices": [
+      {
+        "id": "P-E03_choice_0",
+        "text": "支持本人决定，同时留下撤回申请的期限",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "P-E03_choice_1",
+        "text": "请双方共同写下哪些记录属于自己",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      },
+      {
+        "id": "P-E03_choice_2",
+        "text": "暂不盖章，先将申请交还本人补完",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "pages_02",
+    "ending": "申请开始等待期，或档案分成不同署名的版本，或本人拿回尚未完成的表格。朋友没有被要求一同遗忘，申请人也没有被要求永久承担别人的纪念方式。",
+    "thought": "自主、共同记忆和照护，焦点是本人能否决定共同档案，以及其他人保存自己版本的权利。"
+  },
+  "P-E04": {
+    "id": "P-E04",
+    "name": "城市的落款",
+    "map_index": 1,
+    "text": "广场上的建城书只留得下一个签名。工人、作者、救援者与曾经无偿开门的人都被列在候选名单之外。管理员说，主签名越简洁，人们越容易记住这座城市。一个清洁工正在擦掉石板边上越来越多的小字。",
+    "choices": [
+      {
+        "id": "P-E04_choice_0",
+        "text": "保留主签名，同时复制全部小字",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "P-E04_choice_1",
+        "text": "把唯一签名位置留空，拒绝压缩成一人",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      },
+      {
+        "id": "P-E04_choice_2",
+        "text": "请仍在场的人留下能够追溯的共同落款",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      }
+    ],
+    "reward_count": 2,
+    "enemy_id": "pages_04",
+    "ending": "正文、留白或共同落款成为广场的新样子。清洁工把抹布叠好，第一次有人请他也留下一笔；这一笔不替代其他姓名。",
+    "thought": "集体行动与个人功绩归属。两次奖励来自正文与边注两份独立档案。"
+  },
+  "O-E01": {
+    "id": "O-E01",
+    "name": "提前送达的回信",
+    "map_index": 2,
+    "text": "接收器吐出一封尚未发出的信的回信。收信人知道自己的下一句话可能早已在纸上，却仍认真修改称呼。旁人说修改没有意义，他说至少现在写下的人是自己。拾者只能决定如何帮助这次发送，不能重写已发生的历史。",
+    "choices": [
+      {
+        "id": "O-E01_choice_0",
+        "text": "保留回信，按本人修改后的文本发送",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "O-E01_choice_1",
+        "text": "先核对时间戳与接收线路",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "O-E01_choice_2",
+        "text": "不展示回信内容，只记录发送者此刻的选择",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "observatory_01",
+    "ending": "设备最终记录同一次发送；玩家的选择决定哪些材料被保留、谁在场见证。发信人把称呼改得更温和，没有因此声称自己战胜了时间。",
+    "thought": "决定论背景下的行动理由与自我认同。"
+  },
+  "O-E02": {
+    "id": "O-E02",
+    "name": "只剩一秒的花",
+    "map_index": 2,
+    "text": "站内植物室为一株花维持着局部照明。花会在最后一次校时后开放，随后随整个实验舱失去时间。维护员知道它不会留下种子，却仍在擦拭观察窗。他问的不是该不该救下花，而是是否值得再让一个人看见。",
+    "choices": [
+      {
+        "id": "O-E02_choice_0",
+        "text": "完成照明，让在场的人共同见证",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      },
+      {
+        "id": "O-E02_choice_1",
+        "text": "接入自动摄录系统留下证据",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "O-E02_choice_2",
+        "text": "陪维护员等候，不要求这次绽放产生用途",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "observatory_04",
+    "ending": "花开时只有很短的一帧。它留在共同叙述、摄录画面或两人的沉默里；维护员关掉灯，说今天的工作已经完成。",
+    "thought": "内在价值与工具价值。三个结尾都不许诺改变坍缩终点。"
+  },
+  "O-E03": {
+    "id": "O-E03",
+    "name": "谁来按下停止",
+    "map_index": 2,
+    "text": "实验仍在生成越来越精细的预测，研究员却已经不再看结果。停止后能让他们离开控制台，继续则可能为未来留下最后一条观测。按钮的授权名单上有一位早已离开的人，所有在场者都在等待那份永远不会抵达的许可。",
+    "choices": [
+      {
+        "id": "O-E03_choice_0",
+        "text": "请仍承担风险的人公开表决",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "O-E03_choice_1",
+        "text": "继续一个明确限定的观测周期后停止",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "O-E03_choice_2",
+        "text": "封存当前结果，拒绝继续扩大无人承担的实验",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      }
+    ],
+    "reward_count": 1,
+    "enemy_id": "observatory_03",
+    "ending": "研究员保存表决、最后一轮数据或停机理由。按钮由仍在场的人按下，日志不再伪装成离开者的授权，也不抹去先前实验的成果。",
+    "thought": "制度授权、当事人同意与沉没成本。"
+  },
+  "O-E04": {
+    "id": "O-E04",
+    "name": "终点以外的脚印",
+    "map_index": 2,
+    "text": "记录井中有一串走向尽头的脚印，旁边没有英雄的名字，只有每一步停下来扶正路牌的痕迹。最后的维修员正在补上其中一块，尽管再也不会有人从入口走来。他问拾者是否要在记录里删去这些“没有影响结果”的动作。",
+    "choices": [
+      {
+        "id": "O-E04_choice_0",
+        "text": "完整保留，包括那些无人受益的动作",
+        "risk": "乙",
+        "probabilities": {
+          "reward": 35,
+          "battle": 20,
+          "empty": 45
+        }
+      },
+      {
+        "id": "O-E04_choice_1",
+        "text": "补录动作发生时面对的不确定性",
+        "risk": "甲",
+        "probabilities": {
+          "reward": 55,
+          "battle": 40,
+          "empty": 5
+        }
+      },
+      {
+        "id": "O-E04_choice_2",
+        "text": "把记录交给维修员自行落款",
+        "risk": "丙",
+        "probabilities": {
+          "reward": 15,
+          "battle": 5,
+          "empty": 80
+        }
+      }
+    ],
+    "reward_count": 2,
+    "enemy_id": "observatory_02",
+    "ending": "脚印没有延长时间线，记录却不再只有“最终失败”四字。维修员扶正最后一块路牌，让后来读到它的人知道曾有人认真走过这里。",
+    "thought": "结果、意图与见证的关系。事件回应 Mometa 的主题，但不在征战节点替角色剧情系统确定最终签名。"
+  }
+}
